@@ -1,0 +1,34 @@
+{
+    "description": "",
+    "tags": [],
+    "size": {
+        "height": 516,
+        "width": 690
+    },
+    "objects": [
+        {
+            "id": 77007663,
+            "classId": 6488726,
+            "description": "",
+            "geometryType": "rectangle",
+            "labelerLogin": "inbox@datasetninja.com",
+            "createdAt": "2023-10-25T06:56:43.417Z",
+            "updatedAt": "2023-10-25T06:56:43.417Z",
+            "tags": [],
+            "classTitle": "license plate",
+            "points": {
+                "exterior": [
+                    [
+                        219,
+                        375
+                    ],
+                    [
+                        440,
+                        427
+                    ]
+                ],
+                "interior": []
+            }
+        }
+    ]
+}

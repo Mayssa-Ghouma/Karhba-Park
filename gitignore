@@ -1,0 +1,24 @@
+# Environnement virtuel et caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+
+# Detectron2 (à cloner séparément, voir README)
+detectron2/
+
+# Modèles entraînés (trop lourds pour GitHub : voir « Modèles » dans le README)
+models/**/*.pth
+models/**/*.pt
+
+# Données brutes et données personnelles de l'application
+data/raw/
+data/processed/
+data/parking/
+
+# Résultats volumineux (gardez les images utiles dans docs/images/)
+results/*.csv
+results/*.json

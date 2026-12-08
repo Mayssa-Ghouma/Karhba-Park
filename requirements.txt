@@ -1,0 +1,40 @@
+# ============================================================
+#  Karhba Park : dépendances Python
+#  Installer PyTorch EN PREMIER selon votre matériel (voir README) :
+#    GPU NVIDIA : pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+#    CPU        : pip install torch torchvision torchaudio
+#  puis :  pip install -r requirements.txt
+# ============================================================
+
+# --- Interface ---
+streamlit>=1.32
+
+# --- Deep learning (déjà installés à l'étape précédente) ---
+torch>=2.2
+torchvision>=0.17
+
+# --- Vision par ordinateur / données ---
+numpy>=1.24
+opencv-python>=4.8
+pillow>=10.0
+pandas>=2.0
+matplotlib>=3.7
+tqdm>=4.65
+pycocotools>=2.0.7
+
+# --- Detectron2 (dossier ./detectron2 cloné depuis GitHub, voir README) ---
+fvcore>=0.1.5,<0.1.6
+iopath>=0.1.7,<0.1.10
+omegaconf>=2.1,<2.4
+hydra-core>=1.1
+yacs>=0.1.8
+cloudpickle
+tabulate
+termcolor
+tensorboard
+black
+packaging
+
+# --- Notebooks d'évaluation (01 à 05) ---
+ipykernel
+jupyter

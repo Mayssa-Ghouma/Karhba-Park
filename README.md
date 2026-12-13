@@ -46,9 +46,8 @@ Projet du cours *Vision par ordinateur et application*, Faculté des Sciences de
 | | |
 |---|---|
 | ![En attente](docs/images/01-accueil.png) **Accueil** : en attente d'un véhicule | ![Autorisé](docs/images/02-acces-autorise.png) **Accès autorisé** : la barrière s'ouvre |
-| ![Refusé](docs/images/03-acces-refuse.png) **Accès refusé** : véhicule inconnu | ![À vérifier](docs/images/04-verification-requise.png) **Vérification requise** : validation par le gardien |
-| ![Détails](docs/images/05-details-techniques.png) **Détails techniques** : lecture de chaque modèle | ![Résidents](docs/images/06-residents.png) **Résidents** : enregistrement des matricules |
-| ![Historique](docs/images/07-historique.png) **Historique** : journal des passages | ![Vidéo](docs/images/08-video.png) **Mode vidéo** : matricules distinctes et moments clés |
+| ![Refusé](docs/images/03-acces-refuse.png) **Accès refusé** : véhicule inconnu | ![Résidents](docs/images/06-residents.png) **Résidents** : enregistrement des matricules |
+| ![Historique](docs/images/07-historique.png) **Historique** : journal des passages |
 
 ## 🧠 Architecture du système
 
